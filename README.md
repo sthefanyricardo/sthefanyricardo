@@ -1,5 +1,5 @@
 <!-- markdownlint-disable MD033 MD041 -->
-<div align="center">
+<div align="center" markdown="1">
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=28&pause=1200&color=6567A5&center=true&vCenter=true&width=780&lines=Ol%C3%A1%2C+eu+sou+a+Sthefany!;QA+%2F+QE+Pleno;Qualidade+de+Software+%26+Automa%C3%A7%C3%A3o+de+Testes)](https://git.io/typing-svg)
 
@@ -84,7 +84,7 @@
 
 ---
 
-<div align="center">
+<div align="center" markdown="1">
 
 ## 💬 Vamos Conversar?
 
