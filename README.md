@@ -56,7 +56,7 @@
 | Pilar | Tecnologias & Ferramentas |
 | --- | --- |
 | 🤖 **Automação Web & UI** | `Robot Framework`, `Selenium`, `Browser Library (Playwright)`, `Cypress`, `Pytest` |
-| 🔌 **APIs & Contratos** | `Postman`, `Insomnia`, `Swagger`, `GraphQL`, `JSON Schema`, `Pact`, `JavaScript`, `Robot Framework`, `Requests Library`, `Pytest`, `Playwright`, `Cypress`, `JavaScript` |
+| 🔌 **APIs & Contratos** | `Postman`, `Insomnia`, `Swagger`, `GraphQL`, `JSON Schema`, `Pact`, `Robot Framework`, `Requests Library`, `Pytest`, `Playwright`, `Cypress`, `JavaScript` |
 | 💻 **Linguagens & Dados** | `Python`, `JavaScript`, `SQL`, `PL/SQL`, `SQL Server`, `Oracle`, `PostgreSQL`, `MongoDB` |
 | ⚙️ **DevOps & CI/CD** | `Azure DevOps`, `Git`, `GitHub`, `Docker`, `Pipelines CI/CD` |
 | 📋 **Gestão & Métodos Ágeis** | `Scrum`, `Kanban`, `Continuous Testing`, `BDD/TDD/Gherkin`, `Jira`, `Azure Test Plans`, `Qase.io`, `Confluence`, `Business Map`, `TestLink` |
