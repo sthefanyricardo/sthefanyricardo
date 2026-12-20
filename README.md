@@ -16,7 +16,7 @@
 
 ## 🚀 Impacto & Atuação
 
-- 🏗️ **Arquitetura & Boas Práticas:** estruturação de projetos de automação do zero, definição de padrões, refatoração e otimização com **Robot Framework + Python**.
+- 🏗️ **Arquitetura & Boas Práticas:** estruturação de projetos de automação do zero, definição de padrões, refatoração e otimização.
 - 🌐 **Qualidade Ponta a Ponta:** experiência sólida em testes funcionais, exploratórios, regressão, regressão automatizada (Web/UI e APIs REST/GraphQL), testes de contrato, validações em banco de dados e performance (não funcionais). Gestão e manutenção de planos, cenários e casos de teste.
 - 🔄 **Continuous Testing & DevOps:** integração de suítes automatizadas em pipelines **CI/CD** e validação em múltiplos ambientes.
 - 🤝 **Liderança Técnica & Comunidade:** atuação em **Chapters de QA e Arquitetura**, code review, documentação técnica, onboarding e mentoria de QAs.
@@ -66,11 +66,11 @@
 
 | Pilar | Tecnologias & Ferramentas |
 | --- | --- |
-| 🤖 **Automação Web & UI** | `Robot Framework`, `Browser Library (Playwright)`, `Selenium`, `Cypress`, `Pytest` |
-| 🔌 **APIs & Contratos** | `Postman`, `Requests Library`, `Swagger`, `GraphQL`, `JSON Schema`, `Pact`, `Insomnia` |
+| 🤖 **Automação Web & UI** | `Robot Framework`, `Selenium`, `Browser Library (Playwright)`, `Cypress`, `Pytest` |
+| 🔌 **APIs & Contratos** | `Postman`, `Insomnia`, `Swagger`, `GraphQL`, `JSON Schema`, `Pact`, `JavaScript`, `Requests Library` |
 | 💻 **Linguagens & Dados** | `Python`, `JavaScript`, `SQL`, `PL/SQL`, `SQL Server`, `Oracle`, `PostgreSQL`, `MongoDB` |
 | ⚙️ **DevOps & CI/CD** | `Azure DevOps`, `Git`, `GitHub`, `Docker`, `Pipelines CI/CD` |
-| 📋 **Gestão & Práticas QA** | `Scrum/Kanban`, `Continuous Testing`, `BDD/TDD`, `Jira`, `Azure Test Plans`, `Qase.io`, `Confluence` |
+| 📋 **Gestão & Métodos Ágeis** | `Scrum`, `Kanban`, `Continuous Testing`, `BDD/TDD/Gherkin`, `Jira`, `Azure Test Plans`, `Qase.io`, `Confluence`, `Business Map`, `TestLink` |
 
 ---
 
