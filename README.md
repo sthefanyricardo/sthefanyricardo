@@ -1,40 +1,15 @@
 <!-- markdownlint-disable MD033 MD041 -->
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=28&pause=1200&color=6567A5&center=true&vCenter=true&width=780&lines=Ol%C3%A1%2C+eu+sou+a+Sthefany+Ricardo!;QA+%2F+QE+Pleno+%E2%80%A2+Qualidade+%26+Automa%C3%A7%C3%A3o;Robot+Framework+%E2%80%A2+Python+%E2%80%A2+APIs+%E2%80%A2+CI%2FCD)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=28&pause=1200&color=6567A5&center=true&vCenter=true&width=780&lines=Ol%C3%A1%2C+eu+sou+a+Sthefany!;QA+%2F+QE+Pleno;+%E2%80%A2+Qualidade+de+Software+%26+Automa%C3%A7%C3%A3o+de+Testes)](https://git.io/typing-svg)
 
-**Analista de Qualidade de Software Pleno (QA/QE) na B3** · Formada em ADS (FAM)  
-+4 anos elevando a confiabilidade de software em **Mercado Financeiro, Varejo/ERP e Telecom** 💜
+**Analista de Qualidade de Software Pleno (QA/QE) na B3** · Formada em ADS (IFSP GRU (início em 07/2018 e cancelado em 06/2024) / FAM (transferencia em 06/2024 e conclusão em 2026))  
++4 anos elevando a confiabilidade de software em projetos do segmento **Mercado Financeiro, Varejo/ERP e Telecom** 💜
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-6567a5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sthefanyricardo/)
 [![Gmail](https://img.shields.io/badge/Gmail-6567a5?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sthefannyricardo@gmail.com)
 
 </div>
-
----
-
-## 🤖 Perfil em Modo Teste
-
-```robotframework
-*** Settings ***
-Documentation    Perfil Profissional — Sthefany A. Ricardo (QA/QE Pleno)
-Metadata         Atuação Atual    Analista de Qualidade de Software Pleno @ B3
-Metadata         Formação         ADS (FAM, 2026) & Técnico em Informática (ETEC)
-Metadata         Experiência      +4 anos em Qualidade de Software e Automação de Testes
-
-*** Variables ***
-@{SETORES}           Mercado Financeiro    Varejo & ERP    Telecom
-@{SUPERPODERES}      Arquitetura de Automação    Testes Web & API    CI/CD    Mentoria & Chapter QA
-@{ESTUDANDO_AGORA}   IA aplicada a QA    Agents & MCP    ISTQB FL    RFCP    Postman API Cert
-
-*** Test Cases ***
-Validar Perfil De Engenharia De Qualidade
-    [Documentation]    Garantir qualidade ponta a ponta com código limpo, boas práticas e muito café ☕
-    [Tags]             qa-pleno    automacao    lifelong-learning
-    Dado Que           Atuo com paixão em Engenharia de Qualidade e melhoria contínua
-    Quando             Estruturo frameworks do zero, automatizo Web/APIs e apoio times no Chapter de QA
-    Então              Entrego software confiável, pipelines eficientes e cultura de qualidade    # Status: PASS 💜
-```
 
 ---
 
@@ -45,15 +20,12 @@ Validar Perfil De Engenharia De Qualidade
 - 🔄 **Continuous Testing & DevOps:** integração de suítes automatizadas em pipelines **CI/CD**, gestão de planos/casos de teste e validação em múltiplos ambientes.
 - 🤝 **Liderança Técnica & Comunidade:** atuação em **Chapters de QA e Arquitetura**, code review, documentação técnica, onboarding e mentoria de QAs.
 
-<details>
-<summary>📜 <b>Ver linha do tempo profissional e acadêmica</b></summary>
-
-<br>
+## Linha do tempo profissional e acadêmica
 
 ### 💼 Trajetória Profissional
 
 | Período | Cargo & Empresa | Setor / Principais Entregas |
-|---|---|---|
+| --- | --- | --- |
 | **12/2025 – Atual** | **QA/QE Pleno** · B3 | Mercado Financeiro · Automação Web/APIs, arquitetura e liderança técnica |
 | **09/2025 – 11/2025** | **QA/QE** · Linx | ERP / Varejo de Moda · Arquitetura Tech em Retail, Robot Framework, Python e APIs |
 | **10/2023 – 01/2025** | **QA/QE Jr** · Prime Control | Varejo de Moda · Robot Framework + Python, Postman/JS, Chapter QA e Onboarding |
@@ -63,11 +35,9 @@ Validar Perfil De Engenharia De Qualidade
 ### 🎓 Formação Acadêmica
 
 | Conclusão | Curso | Instituição |
-|---|---|---|
+| --- | --- | --- |
 | **06/2026** | **Tecnólogo em Análise e Desenvolvimento de Sistemas (ADS)** | Centro Universitário FAM |
 | **12/2018** | **Técnico em Informática** | ETEC |
-
-</details>
 
 ---
 
@@ -93,7 +63,7 @@ Validar Perfil De Engenharia De Qualidade
 <br>
 
 | Pilar | Tecnologias & Ferramentas |
-|---|---|
+| --- | --- |
 | 🤖 **Automação Web & UI** | `Robot Framework`, `Browser Library (Playwright)`, `Selenium`, `Cypress`, `Pytest` |
 | 🔌 **APIs & Contratos** | `Postman`, `Requests Library`, `Swagger`, `GraphQL`, `JSON Schema`, `Pact`, `Insomnia` |
 | 💻 **Linguagens & Dados** | `Python`, `JavaScript`, `SQL`, `PL/SQL`, `SQL Server`, `Oracle`, `PostgreSQL`, `MongoDB` |
@@ -110,21 +80,6 @@ Validar Perfil De Engenharia De Qualidade
 
 ---
 
-## 📌 GitHub Stats
-
-<div align="center">
-
-<p>
-  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=sthefanyricardo&show_icons=true&theme=radical&hide_border=true&bg_color=1a1b27&title_color=6567a5&icon_color=6567a5" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=sthefanyricardo&layout=compact&theme=radical&hide_border=true&bg_color=1a1b27&title_color=6567a5" alt="Top Langs" />
-</p>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=sthefanyricardo&theme=radical&hide_border=true&background=1a1b27&ring=6567a5&fire=6567a5&currStreakLabel=6567a5" alt="GitHub Streak" />
-
-</div>
-
----
-
 <div align="center">
 
 ## 💬 Vamos Conversar?
@@ -138,8 +93,6 @@ Bora trocar uma ideia e fortalecer a comunidade! 👇
 <br>
 
 > *"A qualidade nunca é um acidente, é sempre o resultado de um esforço inteligente."* — **John Ruskin**
-
-![Profile Views](https://komarev.com/ghpvc/?username=sthefanyricardo&color=6567a5&style=for-the-badge&label=Visualiza%C3%A7%C3%B5es)
 
 <sub>Feito com 💜 e muito ☕</sub>
 
