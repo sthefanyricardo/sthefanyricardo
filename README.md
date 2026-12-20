@@ -25,8 +25,8 @@
 
 | Período | Cargo & Empresa | Setor / Principais Entregas |
 | --- | --- | --- |
-| **12/2025 – Atual** | **QA/QE Pleno** · B3 | Mercado Financeiro · Automação Web/APIs, arquitetura e liderança técnica |
-| **09/2025 – 11/2025** | **QA/QE** · Linx | ERP / Varejo de Moda · Arquitetura Tech em Retail, Robot Framework, Python e APIs |
+| **12/2025 – Atual** | **QA/QE Pleno** · B3 | Mercado Financeiro · Automação Mensageria Financeira (FIX) / Web / APIs e Arquitetura de Projetos |
+| **09/2025 – 11/2025** | **QA/QE** · Linx | ERP / Varejo / Retail · Arquitetura Tech em Retail, Robot Framework, Python e APIs |
 | **10/2023 – 01/2025** | **QA/QE Jr** · Prime Control | Varejo de Moda · Robot Framework + Python, Postman/JS, Chapter QA e Onboarding |
 | **01/2022 – 08/2023** | **QE Jr** · Accenture | Telecom · Transição para QA, automação com Robot Framework + Python e UFT One |
 | **08/2021 – 12/2021** | **Dev Jr** · Accenture | Telecom · Início em Tech com Banco de Dados, PL/SQL e Siebel CRM Oracle |
