@@ -3,7 +3,9 @@
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=28&pause=1200&color=6567A5&center=true&vCenter=true&width=780&lines=Ol%C3%A1%2C+eu+sou+a+Sthefany!;QA+%2F+QE+Pleno;+Qualidade+de+Software+%26+Automa%C3%A7%C3%A3o+de+Testes.)](https://git.io/typing-svg)
 
-**Analista de Qualidade de Software Pleno (QA/QE) na B3** · Formada em ADS e Técnico em Informática · +4 anos elevando a confiabilidade de software em projetos do segmento **Mercado Financeiro, ERP de Varejo/Retail, Varejo de Moda e Telecom** 💜
+**Analista de Qualidade de Software Pleno (QA/QE) na B3.**  
+**Formada em ADS e Técnico em Informática.**  
+**+4 anos elevando a confiabilidade de software em projetos do segmento Mercado Financeiro, ERP de Varejo/Retail, Varejo de Moda e Telecom.** 💜  
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-6567a5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sthefanyricardo/)
 [![Gmail](https://img.shields.io/badge/Gmail-6567a5?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sthefannyricardo@gmail.com)
