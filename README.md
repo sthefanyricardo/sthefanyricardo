@@ -53,32 +53,24 @@
 
 ## 🛠️ Stack Técnica
 
-<div align="center">
-
-![Robot Framework](https://img.shields.io/badge/Robot_Framework-000000?style=for-the-badge&logo=robot-framework&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
-![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azure-devops&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-
-</div>
-
-<br>
-
 | Pilar | Tecnologias & Ferramentas |
 | --- | --- |
 | 🤖 **Automação Web & UI** | `Robot Framework`, `Selenium`, `Browser Library (Playwright)`, `Cypress`, `Pytest` |
-| 🔌 **APIs & Contratos** | `Postman`, `Insomnia`, `Swagger`, `GraphQL`, `JSON Schema`, `Pact`, `JavaScript`, `Requests Library` |
+| 🔌 **APIs & Contratos** | `Postman`, `Insomnia`, `Swagger`, `GraphQL`, `JSON Schema`, `Pact`, `JavaScript`, `Robot Framework`, `Requests Library`, `Pytest`, `Playwright`, `Cypress`, `JavaScript` |
 | 💻 **Linguagens & Dados** | `Python`, `JavaScript`, `SQL`, `PL/SQL`, `SQL Server`, `Oracle`, `PostgreSQL`, `MongoDB` |
 | ⚙️ **DevOps & CI/CD** | `Azure DevOps`, `Git`, `GitHub`, `Docker`, `Pipelines CI/CD` |
 | 📋 **Gestão & Métodos Ágeis** | `Scrum`, `Kanban`, `Continuous Testing`, `BDD/TDD/Gherkin`, `Jira`, `Azure Test Plans`, `Qase.io`, `Confluence`, `Business Map`, `TestLink` |
+
+---
+
+## ✨ Projetos em Destaque
+
+| Projeto | Foco Técnico | Stack |
+| --- | --- | --- |
+| 🔌 **[Portfólio Automação de APIs](https://github.com/sthefanyricardo/portfolio-automacao-testes-api)** | APIs REST, CRUD, autenticação JWT, JSON Schema, execução paralela e CI/CD | `Robot Framework` `RequestsLibrary` `GitHub Actions` |
+| 🌐 **[Portfólio Automação Web](https://github.com/sthefanyricardo/portfolio-automacao-testes-web)** | Automação de testes Web/UI com arquitetura estruturada e boas práticas | `Robot Framework` `Python` `Web/UI` `GitHub Actions` |
+| 🤖 **[Robot Framework + CI/CD](https://github.com/sthefanyricardo/robot-actions)** | Testes contínuos automatizados integrados em pipeline | `Robot Framework` `Python` `GitHub Actions` |
+| 🧪 **[Cypress + CI/CD](https://github.com/sthefanyricardo/cypress-actions)** | Automação E2E Web com execução contínua em pipeline | `Cypress` `JavaScript` `GitHub Actions` |
 
 ---
 
