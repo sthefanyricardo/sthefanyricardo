@@ -10,6 +10,7 @@ plugins:
   - jekyll-relative-links
 
 # GitHub Pages configuration
+lang: "pt-BR"
 title: "Sthefany Albuquerque Ricardo - QA Engineer"
 description: "Analista de Qualidade de Software e Automação de Testes Pleno"
 url: "https://sthefanyricardo.github.io"
