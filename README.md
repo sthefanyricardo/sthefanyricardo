@@ -15,8 +15,8 @@
 ## 🚀 Impacto & Atuação
 
 - 🏗️ **Arquitetura & Boas Práticas:** estruturação de projetos de automação do zero, definição de padrões, refatoração e otimização com **Robot Framework + Python**.
-- 🌐 **Qualidade Ponta a Ponta:** experiência sólida em testes funcionais, não funcionais, exploratórios, regressão automatizada (Web/UI e APIs REST/GraphQL), testes de contrato, performance e validações em banco de dados.
-- 🔄 **Continuous Testing & DevOps:** integração de suítes automatizadas em pipelines **CI/CD**, gestão de planos/casos de teste e validação em múltiplos ambientes.
+- 🌐 **Qualidade Ponta a Ponta:** experiência sólida em testes funcionais, exploratórios, regressão, regressão automatizada (Web/UI e APIs REST/GraphQL), testes de contrato, validações em banco de dados e performance (não funcionais). Gestão e manutenção de planos, cenários e casos de teste.
+- 🔄 **Continuous Testing & DevOps:** integração de suítes automatizadas em pipelines **CI/CD** e validação em múltiplos ambientes.
 - 🤝 **Liderança Técnica & Comunidade:** atuação em **Chapters de QA e Arquitetura**, code review, documentação técnica, onboarding e mentoria de QAs.
 
 ## Linha do tempo profissional e acadêmica
