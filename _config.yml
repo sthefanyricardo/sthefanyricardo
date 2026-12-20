@@ -2,6 +2,7 @@ markdown: kramdown
 kramdown:
   input: GFM
   syntax_highlighter: rouge
+  parse_block_html: true
   
 plugins:
   - jekyll-remote-theme
@@ -9,8 +10,8 @@ plugins:
   - jekyll-relative-links
 
 # GitHub Pages configuration
-title: "Sthefany Ricardo - QA Engineer"
-description: "Profissional da área de Garantia da Qualidade de Software e Automação de Testes"
+title: "Sthefany Albuquerque Ricardo - QA Engineer"
+description: "Analista de Qualidade de Software e Automação de Testes Pleno"
 url: "https://sthefanyricardo.github.io"
 baseurl: "/sthefanyricardo"
 
