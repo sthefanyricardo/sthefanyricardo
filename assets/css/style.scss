@@ -3,11 +3,11 @@
 
 @import "{{ site.theme }}";
 
-/* Customização simples - apenas cor 6567a5 */
+/* Identidade visual personalizada (#6567a5) */
 
-/* Header gradient com a cor personalizada - mais roxo */
+/* Header com degradê roxo suave */
 .page-header {
-  background: linear-gradient(120deg, #6567a5 0%, #6567a5 100%) !important;
+  background: linear-gradient(120deg, #4e508a 0%, #6567a5 55%, #7a7cc2 100%) !important;
 }
 
 /* Botões do header - fundo branco com texto roxo */
@@ -16,13 +16,14 @@
   background-color: #ffffff !important;
   border-color: #ffffff !important;
   font-weight: 600 !important;
+  transition: background-color 0.2s ease, transform 0.15s ease !important;
 }
 
 .btn:hover {
   color: #4a4d7a !important;
   text-decoration: none !important;
-  background-color: #f0f0f0 !important;
-  border-color: #e0e0e0 !important;
+  background-color: #f4f4fa !important;
+  border-color: #e4e4f2 !important;
 }
 
 /* Links com cor personalizada */
@@ -49,28 +50,53 @@
   color: #6567a5 !important;
 }
 
-/* Headers das tabelas com cor personalizada */
-.main-content table th {
-  background-color: #6567a5 !important;
-  color: #ffffff !important;
-  border: 3px solid rgb(94, 96, 139) !important;
-  padding: 12px 15px !important;
+/* Tags inline (Stack Técnica e Projetos em Destaque) como pílulas limpas */
+.main-content code {
+  background-color: rgba(101, 103, 165, 0.1) !important;
+  color: #4a4d7a !important;
+  border-radius: 5px !important;
+  padding: 2px 7px !important;
+  font-size: 0.85em !important;
 }
 
-/* Bordas das tabelas mais fortes */
+.main-content table code {
+  display: inline-block !important;
+  white-space: nowrap !important;
+  margin: 2px 3px 2px 0 !important;
+}
+
+/* Tabelas */
 .main-content table {
   border-collapse: collapse !important;
   width: 100% !important;
   margin: 1em 0 !important;
 }
 
+.main-content table th {
+  background-color: #6567a5 !important;
+  color: #ffffff !important;
+  border: 2px solid #55578f !important;
+  padding: 12px 15px !important;
+}
+
 .main-content table td {
-  border: 1px solid rgb(94, 96, 139) !important;
+  border: 1px solid rgba(94, 96, 139, 0.45) !important;
   padding: 10px 15px !important;
+  vertical-align: top !important;
 }
 
 .main-content table tr:nth-child(even) {
   background-color: rgba(101, 103, 165, 0.05) !important;
+}
+
+/* Citação no rodapé */
+.main-content blockquote {
+  border-left: 4px solid #6567a5 !important;
+  color: #555770 !important;
+  display: inline-block !important;
+  text-align: left !important;
+  padding: 0.4rem 1rem !important;
+  margin: 1rem auto !important;
 }
 
 /* Divisórias (hr) personalizadas */
