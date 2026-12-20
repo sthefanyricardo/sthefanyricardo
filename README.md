@@ -1,7 +1,7 @@
 <!-- markdownlint-disable MD033 MD041 -->
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=28&pause=1200&color=6567A5&center=true&vCenter=true&width=780&lines=Ol%C3%A1%2C+eu+sou+a+Sthefany!;QA+%2F+QE+Pleno;+Qualidade+de+Software+%26+Automa%C3%A7%C3%A3o+de+Testes.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=28&pause=1200&color=6567A5&center=true&vCenter=true&width=780&lines=Ol%C3%A1%2C+eu+sou+a+Sthefany!;QA+%2F+QE+Pleno;Qualidade+de+Software+%26+Automa%C3%A7%C3%A3o+de+Testes)](https://git.io/typing-svg)
 
 **Ajudo times a entregar software mais confiável com testes bem planejados, automação e colaboração próxima com desenvolvimento e produto.**
 
@@ -28,6 +28,8 @@
 - 🌐 **Qualidade Ponta a Ponta:** experiência sólida em testes funcionais, exploratórios, regressão, regressão automatizada (Web/UI e APIs REST/GraphQL), testes de contrato, validações em banco de dados e performance (não funcionais). Gestão e manutenção de planos, cenários e casos de teste.
 - 🔄 **Continuous Testing & DevOps:** integração de suítes automatizadas em pipelines **CI/CD** e validação em múltiplos ambientes.
 - 🤝 **Liderança Técnica & Comunidade:** atuação em **Chapters de QA e Arquitetura**, code review, documentação técnica, onboarding e mentoria de QAs.
+
+---
 
 ## 📈 Linha do tempo profissional e acadêmica
 
@@ -56,9 +58,9 @@
 | Pilar | Tecnologias & Ferramentas |
 | --- | --- |
 | 🤖 **Automação Web & UI** | `Robot Framework`, `Selenium`, `Browser Library (Playwright)`, `Cypress`, `Pytest` |
-| 🔌 **APIs & Contratos** | `Postman`, `Insomnia`, `Swagger`, `GraphQL`, `JSON Schema`, `Pact`, `Robot Framework`, `Requests Library`, `Pytest`, `Playwright`, `Cypress`, `JavaScript` |
+| 🔌 **APIs & Contratos** | `Postman`, `Insomnia`, `Swagger`, `GraphQL`, `JSON Schema`, `Pact`, `Requests Library` |
 | 💻 **Linguagens & Dados** | `Python`, `JavaScript`, `SQL`, `PL/SQL`, `SQL Server`, `Oracle`, `PostgreSQL`, `MongoDB` |
-| ⚙️ **DevOps & CI/CD** | `Azure DevOps`, `Git`, `GitHub`, `Docker`, `Pipelines CI/CD` |
+| ⚙️ **DevOps & CI/CD** | `Azure DevOps`, `Git`, `GitHub`, `GitHub Actions`, `Docker`, `Pipelines CI/CD` |
 | 📋 **Gestão & Métodos Ágeis** | `Scrum`, `Kanban`, `Continuous Testing`, `BDD/TDD/Gherkin`, `Jira`, `Azure Test Plans`, `Qase.io`, `Confluence`, `Business Map`, `TestLink` |
 
 ---
