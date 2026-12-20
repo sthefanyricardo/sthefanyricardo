@@ -29,7 +29,7 @@
 - 🔄 **Continuous Testing & DevOps:** integração de suítes automatizadas em pipelines **CI/CD** e validação em múltiplos ambientes.
 - 🤝 **Liderança Técnica & Comunidade:** atuação em **Chapters de QA e Arquitetura**, code review, documentação técnica, onboarding e mentoria de QAs.
 
-## Linha do tempo profissional e acadêmica
+## 📈 Linha do tempo profissional e acadêmica
 
 ### 💼 Trajetória Profissional
 
