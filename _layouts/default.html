@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ site.lang | default: "en-US" }}">
+<html lang="{{ site.lang | default: 'pt-BR' }}">
   <head>
     <meta charset="UTF-8">
 
@@ -7,104 +7,26 @@
     <link rel="preconnect" href="https://fonts.gstatic.com">
     <link rel="preload" href="https://fonts.googleapis.com/css?family=Open+Sans:400,700&display=swap" as="style" type="text/css" crossorigin>
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#157878">
+    <meta name="theme-color" content="#6567a5">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
     {% include head-custom.html %}
-
-    <script src="https://unpkg.com/mermaid@11.12.1/dist/mermaid.esm.min.mjs"></script>
-    <script type="module">
-      document.addEventListener('DOMContentLoaded', async () => {
-        const codeBlocks = document.querySelectorAll('pre > code.language-mermaid, code.language-mermaid');
-        if (codeBlocks.length === 0) return; // nada a fazer
-      
-        const render = async (mermaid) => {
-          try {
-            mermaid.initialize?.({ startOnLoad: false });
-          } catch (e) {
-            console.warn('mermaid.initialize falhou, tentando continuar:', e);
-          }
-      
-          codeBlocks.forEach((codeBlock) => {
-            const pre = codeBlock.closest('pre') || codeBlock.parentElement;
-            const graphDefinition = codeBlock.textContent.trim();
-      
-            const mermaidDiv = document.createElement('div');
-            mermaidDiv.className = 'mermaid';
-            mermaidDiv.textContent = graphDefinition;
-      
-            if (pre && pre.parentElement) {
-              pre.parentElement.replaceChild(mermaidDiv, pre);
-            } else if (codeBlock.parentElement) {
-              codeBlock.parentElement.replaceChild(mermaidDiv, codeBlock);
-            }
-          });
-      
-          try {
-            // mermaid.init pode ser síncrono ou retornar Promise dependendo da versão
-            await (mermaid.init?.(undefined, document.querySelectorAll('.mermaid')) ?? Promise.resolve());
-          } catch (err) {
-            console.error('Erro ao renderizar Mermaid:', err);
-          }
-        };
-      
-        // 1) Se já existe o global (UMD), usa direto
-        if (window.mermaid) {
-          return render(window.mermaid);
-        }
-      
-        // 2) Tenta importar bundle (recomendado para v11+)
-        try {
-          const module = await import('https://unpkg.com/mermaid@11.12.1/dist/mermaid.min.js');
-          const mermaidModule = module.default || module;
-          return render(mermaidModule);
-        } catch (err) {
-          console.warn('Import bundle do mermaid falhou (provavelmente CDN/rua). Tentando fallback UMD...', err);
-        }
-      
-        // 3) Fallback: carrega dinamicamente UMD (v9.x) que define window.mermaid
-        try {
-          await new Promise((resolve, reject) => {
-            const s = document.createElement('script');
-            s.src = 'https://unpkg.com/mermaid@10.9.5/dist/mermaid.min.js';
-            s.async = true;
-            s.onload = () => resolve();
-            s.onerror = (e) => reject(e);
-            document.head.appendChild(s);
-          });
-      
-          if (window.mermaid) {
-            return render(window.mermaid);
-          } else {
-            console.error('Fallback carregado mas window.mermaid ainda não disponível.');
-          }
-        } catch (e) {
-          console.error('Falha ao carregar fallback UMD do Mermaid:', e);
-        }
-      });
-    </script>
   </head>
   <body>
-    <a id="skip-to-content" href="#content">Skip to the content.</a>
+    <a id="skip-to-content" href="#content">Pular para o conteúdo.</a>
 
     <header class="page-header" role="banner">
       <h1 class="project-name">{{ page.title | default: site.title | default: site.github.repository_name }}</h1>
       <h2 class="project-tagline">{{ page.description | default: site.description | default: site.github.project_tagline }}</h2>
-      
-      <!-- Botões customizados -->
-      {% if site.github.is_project_page %}
-        <a href="{{ site.github.repository_url }}" class="btn">View on GitHub</a>
-      {% endif %}
-      
-      {% if site.show_downloads %}
-        <!-- Botão de download do CV -->
-        <a href="{{ '/assets/downloads/linkedin_profile_sthefany_albuquerque_ricardo.pdf' | relative_url }}" class="btn" download>
-          📄 Download CV
-        </a>
 
-        <!-- <a href="{{ site.github.zip_url }}" class="btn">Download conteúdo site .zip</a>
-        
-        <a href="{{ site.github.tar_url }}" class="btn">Download conteúdo site .tar.gz</a> -->
+      {% if site.github.is_project_page %}
+        <a href="{{ site.github.repository_url }}" class="btn">Ver no GitHub</a>
+      {% endif %}
+
+      {% if site.show_downloads %}
+        <a href="{{ '/assets/downloads/CV_STHEFANY_ALBUQUERQUE_RICARDO_QA_ENGINEER.pdf' | relative_url }}" class="btn" download>
+          📄 Baixar CV
+        </a>
       {% endif %}
     </header>
 
@@ -113,9 +35,9 @@
 
       <footer class="site-footer">
         {% if site.github.is_project_page %}
-          <span class="site-footer-owner"><a href="{{ site.github.repository_url }}">{{ site.github.repository_name }}</a> is maintained by <a href="{{ site.github.owner_url }}">{{ site.github.owner_name }}</a>.</span>
+          <span class="site-footer-owner"><a href="{{ site.github.repository_url }}">{{ site.github.repository_name }}</a> é mantido por <a href="{{ site.github.owner_url }}">{{ site.github.owner_name }}</a>.</span>
         {% endif %}
-        <span class="site-footer-credits">This page was generated by <a href="https://pages.github.com">GitHub Pages</a>.</span>
+        <span class="site-footer-credits">Publicado com <a href="https://pages.github.com">GitHub Pages</a>.</span>
       </footer>
     </main>
   </body>
