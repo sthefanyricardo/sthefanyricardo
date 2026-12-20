@@ -1,7 +1,7 @@
 <!-- markdownlint-disable MD033 MD041 -->
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=28&pause=1200&color=6567A5&center=true&vCenter=true&width=780&lines=Ol%C3%A1%2C+eu+sou+a+Sthefany!;QA+%2F+QE+Pleno;+%E2%80%A2+Qualidade+de+Software+%26+Automa%C3%A7%C3%A3o+de+Testes)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=28&pause=1200&color=6567A5&center=true&vCenter=true&width=780&lines=Ol%C3%A1%2C+eu+sou+a+Sthefany!;QA+%2F+QE+Pleno;+Qualidade+de+Software+%26+Automa%C3%A7%C3%A3o+de+Testes.)](https://git.io/typing-svg)
 
 **Analista de Qualidade de Software Pleno (QA/QE) na B3** · Formada em ADS e Técnico em Informática · +4 anos elevando a confiabilidade de software em projetos do segmento **Mercado Financeiro, ERP de Varejo/Retail, Varejo de Moda e Telecom** 💜
 
