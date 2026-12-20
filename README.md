@@ -22,7 +22,7 @@
 
 ---
 
-## 🚀 Impacto & Atuação
+## 🚀 Atuação em QA
 
 - 🏗️ **Arquitetura & Boas Práticas:** estruturação de projetos de automação do zero, definição de padrões, refatoração e otimização.
 - 🌐 **Qualidade Ponta a Ponta:** experiência sólida em testes funcionais, exploratórios, regressão, regressão automatizada (Web/UI e APIs REST/GraphQL), testes de contrato, validações em banco de dados e performance (não funcionais). Gestão e manutenção de planos, cenários e casos de teste.
