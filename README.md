@@ -47,9 +47,9 @@
 
 | Conclusão | Curso | Instituição |
 | --- | --- | --- |
-| **06/2026 (completo)** | **Tecnólogo em Análise e Desenvolvimento de Sistemas (ADS)** | Centro Universitário FAM |
-| **06/2024 (transferência)** | **Tecnólogo em Análise e Desenvolvimento de Sistemas (ADS)** | IFSP GRU |
-| **12/2018 (completo)** | **Técnico em Informática** | ETEC Profº Horacio Augusto da Silveira |
+| **06/2024 à 06/2026 (completo)** | **Tecnólogo em Análise e Desenvolvimento de Sistemas (ADS)** | Centro Universitário FAM |
+| **07/2018 à 06/2024 (transferência)** | **Tecnólogo em Análise e Desenvolvimento de Sistemas (ADS)** | IFSP GRU |
+| **07/2017 à 12/2018 (completo)** | **Técnico em Informática** | ETEC Profº Horácio Augusto da Silveira |
 
 ---
 
