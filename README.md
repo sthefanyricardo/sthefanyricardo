@@ -35,21 +35,21 @@
 
 ### 💼 Trajetória Profissional
 
-| Período | Cargo & Empresa | Setor / Principais Entregas |
-| --- | --- | --- |
-| **12/2025 – Atual** | **QA/QE Pleno** · B3 | Mercado Financeiro · Automação Mensageria Financeira (FIX) / Web / APIs e Arquitetura de Projetos |
-| **09/2025 – 11/2025** | **QA/QE** · Linx | ERP / Varejo / Retail · Arquitetura Tech em Retail, Robot Framework, Python e APIs |
-| **10/2023 – 01/2025** | **QA/QE Jr** · Prime Control | Varejo de Moda · Robot Framework + Python, Postman/JS, Chapter QA e Onboarding |
-| **01/2022 – 08/2023** | **QE Jr** · Accenture | Telecom · Transição para QA, automação com Robot Framework + Python e UFT One |
-| **08/2021 – 12/2021** | **Dev Jr** · Accenture | Telecom · Início em Tech com Banco de Dados, PL/SQL e Siebel CRM Oracle |
+| Período | Cargo | Empresa | Setor / Principais Entregas |
+| --- | --- | --- | --- |
+| **12/2025 – Atual** | **QA Engineer Pleno** | B3 | Mercado Financeiro · Automação Mensageria Financeira (FIX) / Web / APIs / Automação de Processos Batch / Validação de Banco de Dados e Arquitetura de Projetos |
+| **09/2025 – 11/2025** | **QA Engineer Jr.** | Linx | ERP / Varejo / Retail · Arquitetura Tech em Retail, Robot Framework, Python e APIs |
+| **10/2023 – 01/2025** | **Analista de Testes Automatizados Jr.** | Prime Control | Varejo de Moda · Robot Framework + Python, Postman/JS, Chapter QA e Onboarding |
+| **01/2022 – 08/2023** | **QA Engineer Jr.** | Accenture | Telecom · Transição para QA, automação com Robot Framework + Python e UFT One |
+| **08/2021 – 12/2021** | **Analista PL/SQL e Siebel CRM Jr.** | Accenture | Telecom · Início em Tech com Banco de Dados, PL/SQL e Siebel CRM Oracle |
 
 ### 🎓 Formação Acadêmica
 
 | Conclusão | Curso | Instituição |
 | --- | --- | --- |
-| **06/2026** | **Tecnólogo em Análise e Desenvolvimento de Sistemas (ADS)** | Centro Universitário FAM |
-| **04/2024 (incompleto / transferência)** | **Tecnólogo em Análise e Desenvolvimento de Sistemas (ADS)** | IFSP GRU |
-| **12/2018** | **Técnico em Informática** | ETEC Profº Horacio Augusto da Silveira |
+| **06/2026 (completo)** | **Tecnólogo em Análise e Desenvolvimento de Sistemas (ADS)** | Centro Universitário FAM |
+| **06/2024 (transferência)** | **Tecnólogo em Análise e Desenvolvimento de Sistemas (ADS)** | IFSP GRU |
+| **12/2018 (completo)** | **Técnico em Informática** | ETEC Profº Horacio Augusto da Silveira |
 
 ---
 
